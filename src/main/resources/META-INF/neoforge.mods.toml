@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "advmultiplier"
+version = "1.1.0"
+displayName = "Advancement Multiplier"
+description = '''
+Each player has their own multiplier. It starts at x1 and doubles every 2 advancements (up to x1024).
+It multiplies block drops, mob drops and mob XP. Drops despawn after 10 seconds.
+Eating enchants a random item in your inventory at the multiplier level, and levels stack.
+'''
+
+[[dependencies.advmultiplier]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.advmultiplier]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
